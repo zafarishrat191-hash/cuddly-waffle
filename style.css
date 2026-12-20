@@ -723,17 +723,15 @@ button {
 }
 
 .orbit-icon {
-  position: absolute;/* Allama Iqbal Image - Right Side */
-
-.profile-image {
-    width: 250px;
-    height: 300px;
-    object-fit: contain;
-    object-position: center;
-    display: block;
-    margin-left: auto;
-    margin-right: 30px;
-    border-radius: 12px;
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #694526;
+  border-radius: 50%;
+  background: #21170f;
+  font-size: 19px;
 }
 
 .icon-one { top: 18px; left: 48%; }
